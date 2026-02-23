@@ -1,0 +1,372 @@
+{
+  "evaluation": [
+    {
+      "request": {
+        "subject": { "type": "user", "id": "CiRmZDA2MTRkMy1jMzlhLTQ3ODEtYjdiZC04Yjk2ZjVhNTEwMGQSBWxvY2Fs" },
+        "action": { "name": "can_read_user" },
+        "resource": { "type": "user", "id": "beth@the-smiths.com" }
+      },
+      "expected": { "decision": true },
+      "name": "Rick can read Beth's user"
+    },
+    {
+      "request": {
+        "subject": { "type": "user", "id": "CiRmZDE2MTRkMy1jMzlhLTQ3ODEtYjdiZC04Yjk2ZjVhNTEwMGQSBWxvY2Fs" },
+        "action": { "name": "can_read_user" },
+        "resource": { "type": "user", "id": "rick@the-citadel.com" }
+      },
+      "expected": { "decision": true },
+      "name": "Morty can read Rick's user"
+    },
+    {
+      "request": {
+        "subject": { "type": "user", "id": "CiRmZDI2MTRkMy1jMzlhLTQ3ODEtYjdiZC04Yjk2ZjVhNTEwMGQSBWxvY2Fs" },
+        "action": { "name": "can_read_user" },
+        "resource": { "type": "user", "id": "morty@the-citadel.com" }
+      },
+      "expected": { "decision": true },
+      "name": "Summer can read Morty's user"
+    },
+    {
+      "request": {
+        "subject": { "type": "user", "id": "CiRmZDM2MTRkMy1jMzlhLTQ3ODEtYjdiZC04Yjk2ZjVhNTEwMGQSBWxvY2Fs" },
+        "action": { "name": "can_read_user" },
+        "resource": { "type": "user", "id": "summer@the-smiths.com" }
+      },
+      "expected": { "decision": true },
+      "name": "Beth can read Summer's user"
+    },
+    {
+      "request": {
+        "subject": { "type": "user", "id": "CiRmZDQ2MTRkMy1jMzlhLTQ3ODEtYjdiZC04Yjk2ZjVhNTEwMGQSBWxvY2Fs" },
+        "action": { "name": "can_read_user" },
+        "resource": { "type": "user", "id": "jerry@the-smiths.com" }
+      },
+      "expected": { "decision": true },
+      "name": "Jerry can read Jerry's user"
+    },
+    {
+      "request": {
+        "subject": { "type": "user", "id": "CiRmZDA2MTRkMy1jMzlhLTQ3ODEtYjdiZC04Yjk2ZjVhNTEwMGQSBWxvY2Fs" },
+        "action": { "name": "can_read_todos" },
+        "resource": { "type": "todo", "id": "todo-1" }
+      },
+      "expected": { "decision": true },
+      "name": "Rick can read todos"
+    },
+    {
+      "request": {
+        "subject": { "type": "user", "id": "CiRmZDE2MTRkMy1jMzlhLTQ3ODEtYjdiZC04Yjk2ZjVhNTEwMGQSBWxvY2Fs" },
+        "action": { "name": "can_read_todos" },
+        "resource": { "type": "todo", "id": "todo-1" }
+      },
+      "expected": { "decision": true },
+      "name": "Morty can read todos"
+    },
+    {
+      "request": {
+        "subject": { "type": "user", "id": "CiRmZDI2MTRkMy1jMzlhLTQ3ODEtYjdiZC04Yjk2ZjVhNTEwMGQSBWxvY2Fs" },
+        "action": { "name": "can_read_todos" },
+        "resource": { "type": "todo", "id": "todo-1" }
+      },
+      "expected": { "decision": true },
+      "name": "Summer can read todos"
+    },
+    {
+      "request": {
+        "subject": { "type": "user", "id": "CiRmZDM2MTRkMy1jMzlhLTQ3ODEtYjdiZC04Yjk2ZjVhNTEwMGQSBWxvY2Fs" },
+        "action": { "name": "can_read_todos" },
+        "resource": { "type": "todo", "id": "todo-1" }
+      },
+      "expected": { "decision": true },
+      "name": "Beth can read todos"
+    },
+    {
+      "request": {
+        "subject": { "type": "user", "id": "CiRmZDQ2MTRkMy1jMzlhLTQ3ODEtYjdiZC04Yjk2ZjVhNTEwMGQSBWxvY2Fs" },
+        "action": { "name": "can_read_todos" },
+        "resource": { "type": "todo", "id": "todo-1" }
+      },
+      "expected": { "decision": true },
+      "name": "Jerry can read todos"
+    },
+    {
+      "request": {
+        "subject": { "type": "user", "id": "CiRmZDA2MTRkMy1jMzlhLTQ3ODEtYjdiZC04Yjk2ZjVhNTEwMGQSBWxvY2Fs" },
+        "action": { "name": "can_create_todo" },
+        "resource": { "type": "todo", "id": "new-todo" }
+      },
+      "expected": { "decision": true },
+      "name": "Rick can create todo"
+    },
+    {
+      "request": {
+        "subject": { "type": "user", "id": "CiRmZDE2MTRkMy1jMzlhLTQ3ODEtYjdiZC04Yjk2ZjVhNTEwMGQSBWxvY2Fs" },
+        "action": { "name": "can_create_todo" },
+        "resource": { "type": "todo", "id": "new-todo" }
+      },
+      "expected": { "decision": true },
+      "name": "Morty can create todo"
+    },
+    {
+      "request": {
+        "subject": { "type": "user", "id": "CiRmZDI2MTRkMy1jMzlhLTQ3ODEtYjdiZC04Yjk2ZjVhNTEwMGQSBWxvY2Fs" },
+        "action": { "name": "can_create_todo" },
+        "resource": { "type": "todo", "id": "new-todo" }
+      },
+      "expected": { "decision": true },
+      "name": "Summer can create todo"
+    },
+    {
+      "request": {
+        "subject": { "type": "user", "id": "CiRmZDM2MTRkMy1jMzlhLTQ3ODEtYjdiZC04Yjk2ZjVhNTEwMGQSBWxvY2Fs" },
+        "action": { "name": "can_create_todo" },
+        "resource": { "type": "todo", "id": "new-todo" }
+      },
+      "expected": { "decision": false },
+      "name": "Beth cannot create todo"
+    },
+    {
+      "request": {
+        "subject": { "type": "user", "id": "CiRmZDQ2MTRkMy1jMzlhLTQ3ODEtYjdiZC04Yjk2ZjVhNTEwMGQSBWxvY2Fs" },
+        "action": { "name": "can_create_todo" },
+        "resource": { "type": "todo", "id": "new-todo" }
+      },
+      "expected": { "decision": false },
+      "name": "Jerry cannot create todo"
+    },
+    {
+      "request": {
+        "subject": { "type": "user", "id": "CiRmZDA2MTRkMy1jMzlhLTQ3ODEtYjdiZC04Yjk2ZjVhNTEwMGQSBWxvY2Fs" },
+        "action": { "name": "can_update_todo" },
+        "resource": { "type": "todo", "id": "todo-1", "properties": { "ownerID": "rick@the-citadel.com" } }
+      },
+      "expected": { "decision": true },
+      "name": "Rick can update own todo"
+    },
+    {
+      "request": {
+        "subject": { "type": "user", "id": "CiRmZDA2MTRkMy1jMzlhLTQ3ODEtYjdiZC04Yjk2ZjVhNTEwMGQSBWxvY2Fs" },
+        "action": { "name": "can_update_todo" },
+        "resource": { "type": "todo", "id": "todo-2", "properties": { "ownerID": "morty@the-citadel.com" } }
+      },
+      "expected": { "decision": true },
+      "name": "Rick can update Morty's todo (evil_genius)"
+    },
+    {
+      "request": {
+        "subject": { "type": "user", "id": "CiRmZDE2MTRkMy1jMzlhLTQ3ODEtYjdiZC04Yjk2ZjVhNTEwMGQSBWxvY2Fs" },
+        "action": { "name": "can_update_todo" },
+        "resource": { "type": "todo", "id": "todo-2", "properties": { "ownerID": "morty@the-citadel.com" } }
+      },
+      "expected": { "decision": true },
+      "name": "Morty can update own todo"
+    },
+    {
+      "request": {
+        "subject": { "type": "user", "id": "CiRmZDE2MTRkMy1jMzlhLTQ3ODEtYjdiZC04Yjk2ZjVhNTEwMGQSBWxvY2Fs" },
+        "action": { "name": "can_update_todo" },
+        "resource": { "type": "todo", "id": "todo-1", "properties": { "ownerID": "rick@the-citadel.com" } }
+      },
+      "expected": { "decision": false },
+      "name": "Morty cannot update Rick's todo"
+    },
+    {
+      "request": {
+        "subject": { "type": "user", "id": "CiRmZDI2MTRkMy1jMzlhLTQ3ODEtYjdiZC04Yjk2ZjVhNTEwMGQSBWxvY2Fs" },
+        "action": { "name": "can_update_todo" },
+        "resource": { "type": "todo", "id": "todo-3", "properties": { "ownerID": "summer@the-smiths.com" } }
+      },
+      "expected": { "decision": true },
+      "name": "Summer can update own todo"
+    },
+    {
+      "request": {
+        "subject": { "type": "user", "id": "CiRmZDI2MTRkMy1jMzlhLTQ3ODEtYjdiZC04Yjk2ZjVhNTEwMGQSBWxvY2Fs" },
+        "action": { "name": "can_update_todo" },
+        "resource": { "type": "todo", "id": "todo-2", "properties": { "ownerID": "morty@the-citadel.com" } }
+      },
+      "expected": { "decision": false },
+      "name": "Summer cannot update Morty's todo"
+    },
+    {
+      "request": {
+        "subject": { "type": "user", "id": "CiRmZDM2MTRkMy1jMzlhLTQ3ODEtYjdiZC04Yjk2ZjVhNTEwMGQSBWxvY2Fs" },
+        "action": { "name": "can_update_todo" },
+        "resource": { "type": "todo", "id": "todo-4", "properties": { "ownerID": "beth@the-smiths.com" } }
+      },
+      "expected": { "decision": false },
+      "name": "Beth cannot update own todo (viewer)"
+    },
+    {
+      "request": {
+        "subject": { "type": "user", "id": "CiRmZDM2MTRkMy1jMzlhLTQ3ODEtYjdiZC04Yjk2ZjVhNTEwMGQSBWxvY2Fs" },
+        "action": { "name": "can_update_todo" },
+        "resource": { "type": "todo", "id": "todo-1", "properties": { "ownerID": "rick@the-citadel.com" } }
+      },
+      "expected": { "decision": false },
+      "name": "Beth cannot update Rick's todo"
+    },
+    {
+      "request": {
+        "subject": { "type": "user", "id": "CiRmZDQ2MTRkMy1jMzlhLTQ3ODEtYjdiZC04Yjk2ZjVhNTEwMGQSBWxvY2Fs" },
+        "action": { "name": "can_update_todo" },
+        "resource": { "type": "todo", "id": "todo-5", "properties": { "ownerID": "jerry@the-smiths.com" } }
+      },
+      "expected": { "decision": false },
+      "name": "Jerry cannot update own todo (viewer)"
+    },
+    {
+      "request": {
+        "subject": { "type": "user", "id": "CiRmZDQ2MTRkMy1jMzlhLTQ3ODEtYjdiZC04Yjk2ZjVhNTEwMGQSBWxvY2Fs" },
+        "action": { "name": "can_update_todo" },
+        "resource": { "type": "todo", "id": "todo-2", "properties": { "ownerID": "morty@the-citadel.com" } }
+      },
+      "expected": { "decision": false },
+      "name": "Jerry cannot update Morty's todo"
+    },
+    {
+      "request": {
+        "subject": { "type": "user", "id": "CiRmZDA2MTRkMy1jMzlhLTQ3ODEtYjdiZC04Yjk2ZjVhNTEwMGQSBWxvY2Fs" },
+        "action": { "name": "can_delete_todo" },
+        "resource": { "type": "todo", "id": "todo-1", "properties": { "ownerID": "rick@the-citadel.com" } }
+      },
+      "expected": { "decision": true },
+      "name": "Rick can delete own todo"
+    },
+    {
+      "request": {
+        "subject": { "type": "user", "id": "CiRmZDA2MTRkMy1jMzlhLTQ3ODEtYjdiZC04Yjk2ZjVhNTEwMGQSBWxvY2Fs" },
+        "action": { "name": "can_delete_todo" },
+        "resource": { "type": "todo", "id": "todo-2", "properties": { "ownerID": "morty@the-citadel.com" } }
+      },
+      "expected": { "decision": true },
+      "name": "Rick can delete Morty's todo (admin)"
+    },
+    {
+      "request": {
+        "subject": { "type": "user", "id": "CiRmZDE2MTRkMy1jMzlhLTQ3ODEtYjdiZC04Yjk2ZjVhNTEwMGQSBWxvY2Fs" },
+        "action": { "name": "can_delete_todo" },
+        "resource": { "type": "todo", "id": "todo-2", "properties": { "ownerID": "morty@the-citadel.com" } }
+      },
+      "expected": { "decision": true },
+      "name": "Morty can delete own todo"
+    },
+    {
+      "request": {
+        "subject": { "type": "user", "id": "CiRmZDE2MTRkMy1jMzlhLTQ3ODEtYjdiZC04Yjk2ZjVhNTEwMGQSBWxvY2Fs" },
+        "action": { "name": "can_delete_todo" },
+        "resource": { "type": "todo", "id": "todo-1", "properties": { "ownerID": "rick@the-citadel.com" } }
+      },
+      "expected": { "decision": false },
+      "name": "Morty cannot delete Rick's todo"
+    },
+    {
+      "request": {
+        "subject": { "type": "user", "id": "CiRmZDI2MTRkMy1jMzlhLTQ3ODEtYjdiZC04Yjk2ZjVhNTEwMGQSBWxvY2Fs" },
+        "action": { "name": "can_delete_todo" },
+        "resource": { "type": "todo", "id": "todo-3", "properties": { "ownerID": "summer@the-smiths.com" } }
+      },
+      "expected": { "decision": true },
+      "name": "Summer can delete own todo"
+    },
+    {
+      "request": {
+        "subject": { "type": "user", "id": "CiRmZDI2MTRkMy1jMzlhLTQ3ODEtYjdiZC04Yjk2ZjVhNTEwMGQSBWxvY2Fs" },
+        "action": { "name": "can_delete_todo" },
+        "resource": { "type": "todo", "id": "todo-2", "properties": { "ownerID": "morty@the-citadel.com" } }
+      },
+      "expected": { "decision": false },
+      "name": "Summer cannot delete Morty's todo"
+    },
+    {
+      "request": {
+        "subject": { "type": "user", "id": "CiRmZDM2MTRkMy1jMzlhLTQ3ODEtYjdiZC04Yjk2ZjVhNTEwMGQSBWxvY2Fs" },
+        "action": { "name": "can_delete_todo" },
+        "resource": { "type": "todo", "id": "todo-4", "properties": { "ownerID": "beth@the-smiths.com" } }
+      },
+      "expected": { "decision": false },
+      "name": "Beth cannot delete own todo (viewer)"
+    },
+    {
+      "request": {
+        "subject": { "type": "user", "id": "CiRmZDM2MTRkMy1jMzlhLTQ3ODEtYjdiZC04Yjk2ZjVhNTEwMGQSBWxvY2Fs" },
+        "action": { "name": "can_delete_todo" },
+        "resource": { "type": "todo", "id": "todo-1", "properties": { "ownerID": "rick@the-citadel.com" } }
+      },
+      "expected": { "decision": false },
+      "name": "Beth cannot delete Rick's todo"
+    },
+    {
+      "request": {
+        "subject": { "type": "user", "id": "CiRmZDQ2MTRkMy1jMzlhLTQ3ODEtYjdiZC04Yjk2ZjVhNTEwMGQSBWxvY2Fs" },
+        "action": { "name": "can_delete_todo" },
+        "resource": { "type": "todo", "id": "todo-5", "properties": { "ownerID": "jerry@the-smiths.com" } }
+      },
+      "expected": { "decision": false },
+      "name": "Jerry cannot delete own todo (viewer)"
+    },
+    {
+      "request": {
+        "subject": { "type": "user", "id": "CiRmZDQ2MTRkMy1jMzlhLTQ3ODEtYjdiZC04Yjk2ZjVhNTEwMGQSBWxvY2Fs" },
+        "action": { "name": "can_delete_todo" },
+        "resource": { "type": "todo", "id": "todo-1", "properties": { "ownerID": "rick@the-citadel.com" } }
+      },
+      "expected": { "decision": false },
+      "name": "Jerry cannot delete Rick's todo"
+    }
+  ],
+  "evaluations": [
+    {
+      "request": {
+        "subject": { "type": "user", "id": "CiRmZDA2MTRkMy1jMzlhLTQ3ODEtYjdiZC04Yjk2ZjVhNTEwMGQSBWxvY2Fs" },
+        "action": { "name": "can_delete_todo" },
+        "evaluations": [
+          { "resource": { "type": "todo", "id": "todo-1", "properties": { "ownerID": "rick@the-citadel.com" } } },
+          { "resource": { "type": "todo", "id": "todo-2", "properties": { "ownerID": "morty@the-citadel.com" } } }
+        ]
+      },
+      "expected": {
+        "evaluations": [
+          { "decision": true },
+          { "decision": true }
+        ]
+      },
+      "name": "Rick can delete any todo (batch)"
+    },
+    {
+      "request": {
+        "subject": { "type": "user", "id": "CiRmZDE2MTRkMy1jMzlhLTQ3ODEtYjdiZC04Yjk2ZjVhNTEwMGQSBWxvY2Fs" },
+        "action": { "name": "can_delete_todo" },
+        "evaluations": [
+          { "resource": { "type": "todo", "id": "todo-2", "properties": { "ownerID": "morty@the-citadel.com" } } },
+          { "resource": { "type": "todo", "id": "todo-1", "properties": { "ownerID": "rick@the-citadel.com" } } }
+        ]
+      },
+      "expected": {
+        "evaluations": [
+          { "decision": true },
+          { "decision": false }
+        ]
+      },
+      "name": "Morty can delete own but not Rick's (batch)"
+    },
+    {
+      "request": {
+        "subject": { "type": "user", "id": "CiRmZDQ2MTRkMy1jMzlhLTQ3ODEtYjdiZC04Yjk2ZjVhNTEwMGQSBWxvY2Fs" },
+        "action": { "name": "can_delete_todo" },
+        "evaluations": [
+          { "resource": { "type": "todo", "id": "todo-5", "properties": { "ownerID": "jerry@the-smiths.com" } } },
+          { "resource": { "type": "todo", "id": "todo-1", "properties": { "ownerID": "rick@the-citadel.com" } } }
+        ]
+      },
+      "expected": {
+        "evaluations": [
+          { "decision": false },
+          { "decision": false }
+        ]
+      },
+      "name": "Jerry cannot delete any todo (batch)"
+    }
+  ]
+}
